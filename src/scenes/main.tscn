@@ -1,5 +1,7 @@
 [gd_scene format=3 uid="uid://bj1mlvbtbpfwl"]
 
+[ext_resource type="Script" uid="uid://ckrexcj8bnsb8" path="res://src/scripts/change_scene.gd" id="1_kkvs4"]
+
 [sub_resource type="GDScript" id="GDScript_1fxj6"]
 script/source = "# res://main.gd
 extends Control
@@ -56,3 +58,8 @@ layout_mode = 0
 offset_right = 191.0
 offset_bottom = 23.0
 text = "Estado del Sistema: Listo"
+
+[node name="SceneChanger" type="Node" parent="." unique_id=335680209]
+script = ExtResource("1_kkvs4")
+
+[connection signal="pressed" from="VBoxMenu/BtnSimular" to="SceneChanger" method="_on_btn_simular_pressed_navigation"]
