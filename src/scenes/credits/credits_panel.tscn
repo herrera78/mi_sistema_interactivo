@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://dwt0pg0muvumk"]
+
+[ext_resource type="Script" uid="uid://dqs4lg12c210t" path="res://src/scenes/credits/credits_panel.gd" id="1_w2i6q"]
+
+[node name="CreditsPanel" type="Control" unique_id=1159354038]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_w2i6q")
+
+[node name="Label" type="Label" parent="." unique_id=384473006]
+layout_mode = 0
+offset_left = 126.0
+offset_top = 109.0
+offset_right = 442.0
+offset_bottom = 132.0
+scale = Vector2(2.6984491, 5.0255995)
+text = "Desarrollado por: [Su Nombre Completo]"
+
+[node name="BtnBack" type="Button" parent="." unique_id=1506553388]
+layout_mode = 0
+offset_left = 507.0
+offset_top = 479.0
+offset_right = 631.0
+offset_bottom = 510.0
+scale = Vector2(2.0201788, 1.9558809)
+text = "Volver al Menú"

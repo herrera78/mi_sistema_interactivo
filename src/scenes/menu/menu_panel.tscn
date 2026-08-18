@@ -1,0 +1,47 @@
+[gd_scene format=3 uid="uid://bj1mlvbtbpfwl"]
+
+[ext_resource type="Script" uid="uid://bxnoi1i5iev03" path="res://src/scenes/menu/menu_panel.gd" id="1_3fi7p"]
+
+[node name="MenuPanel" type="Control" unique_id=927752642]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_3fi7p")
+
+[node name="VBoxMenu" type="VBoxContainer" parent="." unique_id=128101012]
+layout_mode = 0
+offset_left = 318.00003
+offset_top = 73.0
+offset_right = 464.00003
+offset_bottom = 209.0
+scale = Vector2(3.529066, 4.010246)
+
+[node name="BtnSimular" type="Button" parent="VBoxMenu" unique_id=1411464391]
+layout_mode = 2
+text = "Iniciar Simulación"
+
+[node name="BtnConfig" type="Button" parent="VBoxMenu" unique_id=123236748]
+layout_mode = 2
+text = "Configuración"
+
+[node name="BtnCredits" type="Button" parent="VBoxMenu" unique_id=1316141828]
+layout_mode = 2
+text = "Créditos"
+
+[node name="BtnSalir" type="Button" parent="VBoxMenu" unique_id=1296972706]
+layout_mode = 2
+text = "Cerrar Aplicación"
+
+[node name="LblEstado" type="Label" parent="." unique_id=669600695]
+layout_mode = 0
+offset_right = 191.0
+offset_bottom = 23.0
+scale = Vector2(1.3954424, 1.975609)
+text = "Estado del Sistema: Listo"
+
+[node name="SceneChanger" type="Node" parent="." unique_id=335680209]
+
+[connection signal="pressed" from="VBoxMenu/BtnSimular" to="SceneChanger" method="_on_btn_simular_pressed_navigation"]

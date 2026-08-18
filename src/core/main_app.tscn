@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://chmjba00ywh03"]
+
+[ext_resource type="Script" uid="uid://c1s6beql7jlol" path="res://src/core/main_app.gd" id="1_yy4rq"]
+
+[node name="MainApp" type="Node" unique_id=1053468833]
+script = ExtResource("1_yy4rq")
+
+[node name="SceneContainer" type="Control" parent="." unique_id=2108021855]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0

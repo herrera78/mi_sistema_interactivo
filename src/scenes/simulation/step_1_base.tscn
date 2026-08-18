@@ -1,16 +1,15 @@
 [gd_scene format=3 uid="uid://b2nigycgjuuvn"]
 
-[ext_resource type="Script" uid="uid://bl3yf5muqghcd" path="res://src/scripts/main_level_1.gd" id="1_0oy0a"]
-[ext_resource type="Script" uid="uid://ckrexcj8bnsb8" path="res://src/scripts/change_scene.gd" id="2_qy4po"]
+[ext_resource type="Script" uid="uid://bl3yf5muqghcd" path="res://src/scenes/simulation/step_1_base.gd" id="1_vfrwq"]
 
-[node name="MainLevel1" type="Control" unique_id=2049300810]
+[node name="Step1Base" type="Control" unique_id=2049300810]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-script = ExtResource("1_0oy0a")
+script = ExtResource("1_vfrwq")
 
 [node name="LblTitle" type="Label" parent="." unique_id=44129430]
 layout_mode = 0
@@ -58,6 +57,3 @@ layout_mode = 2
 text = "Volver al Menú"
 
 [node name="SceneChanger" type="Node" parent="." unique_id=1071629968]
-script = ExtResource("2_qy4po")
-
-[connection signal="pressed" from="HBoxNavigation/BtnVolver" to="SceneChanger" method="_on_btn_volver_pressed"]

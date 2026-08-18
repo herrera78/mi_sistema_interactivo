@@ -12,7 +12,10 @@ func _ready() -> void:
 	btn_ingrediente_2.pressed.connect(_on_ingrediente_selected.bind("Base Integral", 2000))
 	
 	# Conexión del botón de salida/regreso
-	btn_volver.pressed.connect(_on_btn_volver_pressed)
+	# btn_volver.pressed.connect(_on_btn_volver_pressed)
+	btn_volver.pressed.connect(func() -> void:
+		EventBus.navigation_requested.emit("res://src/scenes/menu/menu_panel.tscn")
+		)
 
 func _on_ingrediente_selected(nombre_base: String, costo: int) -> void:
 	lbl_status_local.text = "Selección local: %s (+$%d)" % [nombre_base, costo]

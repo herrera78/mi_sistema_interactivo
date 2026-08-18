@@ -11,9 +11,14 @@ config_version=5
 [application]
 
 config/name="mi_proyecto_interactivo"
-run/main_scene="uid://bj1mlvbtbpfwl"
+config/version="2"
+run/main_scene="uid://chmjba00ywh03"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="res://src/assets/ui/icon.svg"
+
+[autoload]
+
+EventBus="*uid://c25rpnnmhaw2j"
 
 [display]
 
